@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Tecnologías JavaScript y AJAX</h1>
+        
+        <!-- ==================== SECCIÓN JAVASCRIPT ==================== -->
+        <div class="section">
+            <h2>📘 Ejercicios de JavaScript</h2>
+            
+            <div class="cards-grid">
+                <!-- CARD 1: PALÍNDROMO -->
+                <div class="card">
+                    <h3>Comprobar Palíndromo</h3>
+                    <input type="text" id="inputPalindromo" placeholder="Ejemplo: Anita lava la tina">
+                    <button onclick="comprobarPalindromo()">Verificar</button>
+                    <div class="resultado" id="resultadoPalindromo">El resultado aparecerá aquí...</div>
+                </div>
+                
+                <!-- CARD 2: NÚMERO MAYOR -->
+                <div class="card">
+                    <h3>Encontrar Número Mayor</h3>
+                    <input type="number" id="numero1" placeholder="Primer número">
+                    <input type="number" id="numero2" placeholder="Segundo número">
+                    <button onclick="encontrarMayor()">Comparar</button>
+                    <div class="resultado" id="resultadoMayor">El resultado aparecerá aquí...</div>
+                </div>
+                
+                <!-- CARD 3: ESCRIBIR VOCALES -->
+                <div class="card">
+                    <h3>Extraer Vocales Únicas</h3>
+                    <input type="text" id="inputVocales" placeholder="Escribe una frase">
+                    <button onclick="extraerVocales()">Extraer</button>
+                    <div class="resultado" id="resultadoVocales">El resultado aparecerá aquí...</div>
+                </div>
+                
+                <!-- CARD 4: CONTAR VOCALES -->
+                <div class="card">
+                    <h3>Contar Vocales</h3>
+                    <input type="text" id="inputContarVocales" placeholder="Escribe una frase">
+                    <button onclick="contarVocales()">Contar</button>
+                    <div class="resultado" id="resultadoContarVocales">El resultado aparecerá aquí...</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ==================== SECCIÓN AJAX ==================== -->
+        <div class="section">
+            <h2>🌐 Peticiones AJAX con XMLHttpRequest</h2>
+            
+            <div class="ajax-container">
+                <!-- Input de URL y botón -->
+                <div class="ajax-input-group">
+                    <label for="urlInput">URL:</label>
+                    <input type="text" id="urlInput" placeholder="Introduce la URL">
+                    <button onclick="cargarContenido()">Mostrar Contenidos</button>
+                </div>
+                
+                <div class="ajax-grid">
+                    <div class="ajax-output">
+                        <h4>📡 Estado de la Petición (readyState)</h4>
+                        <div class="ajax-output-content" id="estadoPeticion">Esperando petición...</div>
+                    </div>
+                    
+                    <div class="ajax-output">
+                        <h4>✅ Código de Estado HTTP</h4>
+                        <div class="ajax-output-content" id="codigoEstado">Esperando respuesta...</div>
+                    </div>
+                </div>
+                
+                <div class="ajax-output">
+                    <h4>📋 Cabeceras de Respuesta</h4>
+                    <div class="ajax-output-content" id="cabecerasRespuesta">Esperando respuesta...</div>
+                </div>
+                
+                <div class="ajax-output">
+                    <h4>📄 Contenido de la Respuesta</h4>
+                    <div class="ajax-output-content" id="contenidoRespuesta">Esperando respuesta...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
